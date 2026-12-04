@@ -1,0 +1,65 @@
+{
+  "pad_tokens_target": 1000000,
+  "swe_pass_rate": 1.0,
+  "swe_results": [
+    {
+      "task_id": "ledger_idempotency_rounding",
+      "prompt_tokens": 1137873,
+      "reasoning_tokens": 987,
+      "passed": true,
+      "pytest_exit_code": 0,
+      "detail": "..                                                                       [100%]\n2 passed in 0.01s\n\n/Users/saiduttaabhishekdash/subq-bench/.venv/lib/python3.12/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration opt",
+      "total_s": 28.848016459000064,
+      "cost_usd": 0.1145693
+    },
+    {
+      "task_id": "dag_scheduler_cycle_priority",
+      "prompt_tokens": 1137662,
+      "reasoning_tokens": 1991,
+      "passed": true,
+      "pytest_exit_code": 0,
+      "detail": "..                                                                       [100%]\n2 passed in 0.01s\n\n/Users/saiduttaabhishekdash/subq-bench/.venv/lib/python3.12/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration opt",
+      "total_s": 31.543316333001712,
+      "cost_usd": 0.11487470000000001
+    },
+    {
+      "task_id": "ttl_lru_eviction",
+      "prompt_tokens": 1137541,
+      "reasoning_tokens": 4152,
+      "passed": true,
+      "pytest_exit_code": 0,
+      "detail": ".                                                                        [100%]\n1 passed in 0.01s\n\n/Users/saiduttaabhishekdash/subq-bench/.venv/lib/python3.12/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration opt",
+      "total_s": 66.31641462500556,
+      "cost_usd": 0.1160216
+    }
+  ],
+  "long_features": [
+    {
+      "check": "strict_json_1m",
+      "prompt_tokens": 1002423,
+      "passed": true,
+      "detail": {
+        "alert": true,
+        "station": "NORD-7",
+        "temp_c": 19
+      },
+      "cost_usd": 0.1003083
+    },
+    {
+      "check": "tool_call_1m",
+      "prompt_tokens": 1002710,
+      "passed": true,
+      "detail": [
+        {
+          "id": "call_991ae63563febcb4c9c30fb7",
+          "type": "function",
+          "function": {
+            "name": "lookup_inventory",
+            "arguments": "{\"sku\": \"SKU-772\", \"warehouse\": \"EAST-4\"}"
+          }
+        }
+      ],
+      "cost_usd": 0.10028996000000001
+    }
+  ]
+}

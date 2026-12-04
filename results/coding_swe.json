@@ -1,0 +1,55 @@
+{
+  "pass_rate": 1.0,
+  "passed": 3,
+  "total": 3,
+  "reasoning_effort": "high",
+  "results": [
+    {
+      "task_id": "ledger_idempotency_rounding",
+      "passed": true,
+      "prompt_tokens": 773,
+      "completion_tokens": 1419,
+      "reasoning_tokens": 847,
+      "modified_files": [
+        "pkg/ledger.py",
+        "pkg/rates.py"
+      ],
+      "pytest_exit_code": 0,
+      "pytest_output": "..                                                                       [100%]\n2 passed in 0.01s\n\n/Users/saiduttaabhishekdash/subq-bench/.venv/lib/python3.12/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\". Set it to \"fixture-scope\" to keep the current behavior.\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))",
+      "ttft_any_s": 5.266064416995505,
+      "total_s": 6.278085208992707,
+      "cost_usd": 0.0007176799999999999
+    },
+    {
+      "task_id": "dag_scheduler_cycle_priority",
+      "passed": true,
+      "prompt_tokens": 562,
+      "completion_tokens": 2864,
+      "reasoning_tokens": 2415,
+      "modified_files": [
+        "dag/graph.py",
+        "dag/scheduler.py"
+      ],
+      "pytest_exit_code": 0,
+      "pytest_output": "..                                                                       [100%]\n2 passed in 0.01s\n\n/Users/saiduttaabhishekdash/subq-bench/.venv/lib/python3.12/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\". Set it to \"fixture-scope\" to keep the current behavior.\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))",
+      "ttft_any_s": 12.27115316700656,
+      "total_s": 13.091442292003194,
+      "cost_usd": 0.0014421199999999999
+    },
+    {
+      "task_id": "ttl_lru_eviction",
+      "passed": true,
+      "prompt_tokens": 441,
+      "completion_tokens": 3062,
+      "reasoning_tokens": 2674,
+      "modified_files": [
+        "cache_pkg/cache.py"
+      ],
+      "pytest_exit_code": 0,
+      "pytest_output": ".                                                                        [100%]\n1 passed in 0.01s\n\n/Users/saiduttaabhishekdash/subq-bench/.venv/lib/python3.12/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\". Set it to \"fixture-scope\" to keep the current behavior.\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))",
+      "ttft_any_s": 11.067963416018756,
+      "total_s": 13.228102833003504,
+      "cost_usd": 0.00154054
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "tokens_per_req": 40000,
+  "levels": [
+    {
+      "concurrency": 1,
+      "succeeded": 1,
+      "failed": 0,
+      "wall_s": 2.1294008330150973,
+      "mean_ttft_s": 2.11018770802184,
+      "max_ttft_s": 2.11018770802184,
+      "errors": []
+    },
+    {
+      "concurrency": 4,
+      "succeeded": 4,
+      "failed": 0,
+      "wall_s": 3.472992333001457,
+      "mean_ttft_s": 2.941614593997656,
+      "max_ttft_s": 3.4708201669855043,
+      "errors": []
+    },
+    {
+      "concurrency": 8,
+      "succeeded": 8,
+      "failed": 0,
+      "wall_s": 2.9915034160076175,
+      "mean_ttft_s": 2.381050989504729,
+      "max_ttft_s": 2.9139120419858955,
+      "errors": []
+    }
+  ]
+}

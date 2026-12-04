@@ -1,0 +1,115 @@
+{
+  "sizes": [
+    128000,
+    1000000
+  ],
+  "reasoning_effort": "high",
+  "overall_score": 1.0,
+  "exact_pass_rate": 1.0,
+  "results": [
+    {
+      "task": "absence_detection",
+      "context_target": 128000,
+      "prompt_tokens": 128226,
+      "completion_tokens": 134,
+      "reasoning_tokens": 121,
+      "score": 1.0,
+      "passed": true,
+      "detail": "tp=3/3, fp=0, ans=EP-04, EP-11, EP-17",
+      "ttft_any_s": 4.685336208000081,
+      "total_s": 4.708470708021196,
+      "cost_usd": 0.012889600000000001
+    },
+    {
+      "task": "dense_global_counting",
+      "context_target": 128000,
+      "prompt_tokens": 131113,
+      "completion_tokens": 4368,
+      "reasoning_tokens": 4365,
+      "score": 1.0,
+      "passed": true,
+      "detail": "pred=180, expected=180, rel_err=0.0%",
+      "ttft_any_s": 16.711619999987306,
+      "total_s": 16.724109915987356,
+      "cost_usd": 0.015295300000000001
+    },
+    {
+      "task": "near_duplicate_code",
+      "context_target": 128000,
+      "prompt_tokens": 128373,
+      "completion_tokens": 203,
+      "reasoning_tokens": 184,
+      "score": 1.0,
+      "passed": true,
+      "detail": "fn_ok=True, rate_ok=True, ans=`compute_fee_v11` uses the different multiplier: `0.082`.",
+      "ttft_any_s": 7.0974178750184365,
+      "total_s": 7.490061959018931,
+      "cost_usd": 0.0129388
+    },
+    {
+      "task": "last_write_wins",
+      "context_target": 128000,
+      "prompt_tokens": 129181,
+      "completion_tokens": 259,
+      "reasoning_tokens": 240,
+      "score": 1.0,
+      "passed": true,
+      "detail": "v13_ok=True, v25_ok=True, ans=#13=TOK-27860, FINAL=TOK-37480",
+      "ttft_any_s": 4.768935165979201,
+      "total_s": 4.791625832993304,
+      "cost_usd": 0.013047600000000001
+    },
+    {
+      "task": "absence_detection",
+      "context_target": 1000000,
+      "prompt_tokens": 999040,
+      "completion_tokens": 159,
+      "reasoning_tokens": 146,
+      "score": 1.0,
+      "passed": true,
+      "detail": "tp=3/3, fp=0, ans=EP-04, EP-11, EP-17",
+      "ttft_any_s": 17.745987417001743,
+      "total_s": 17.780189999990398,
+      "cost_usd": 0.0999835
+    },
+    {
+      "task": "dense_global_counting",
+      "context_target": 1000000,
+      "prompt_tokens": 996855,
+      "completion_tokens": 7945,
+      "reasoning_tokens": 7942,
+      "score": 1.0,
+      "passed": true,
+      "detail": "pred=420, expected=420, rel_err=0.0%",
+      "ttft_any_s": 52.97837791699567,
+      "total_s": 53.05232312498265,
+      "cost_usd": 0.103658
+    },
+    {
+      "task": "near_duplicate_code",
+      "context_target": 1000000,
+      "prompt_tokens": 1005396,
+      "completion_tokens": 105,
+      "reasoning_tokens": 21,
+      "score": 1.0,
+      "passed": true,
+      "detail": "fn_ok=True, rate_ok=True, ans=**`compute_fee_v11`** uses multiplier `0.082` (all other versions use `0.075`).\n\n```python\ndef compute_fee_v11(amount_ce",
+      "ttft_any_s": 18.787510334019316,
+      "total_s": 18.814961666997988,
+      "cost_usd": 0.1005921
+    },
+    {
+      "task": "last_write_wins",
+      "context_target": 1000000,
+      "prompt_tokens": 992797,
+      "completion_tokens": 80,
+      "reasoning_tokens": 61,
+      "score": 1.0,
+      "passed": true,
+      "detail": "v13_ok=True, v25_ok=True, ans=#13=TOK-53474, FINAL=TOK-15055",
+      "ttft_any_s": 16.649275500007207,
+      "total_s": 16.69625045900466,
+      "cost_usd": 0.09931970000000001
+    }
+  ]
+}
