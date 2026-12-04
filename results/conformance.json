@@ -1,0 +1,64 @@
+[
+  {
+    "name": "models_endpoint",
+    "passed": true,
+    "details": "Listed models: ['subq-savant-1.4', 'subq-savant-latest', 'subq-snap-1.1', 'subq-snap-1.2', 'subq-snap-latest', 'subq-snap-preview']",
+    "cost_usd": 0.0,
+    "extra": {
+      "models": [
+        "subq-savant-1.4",
+        "subq-savant-latest",
+        "subq-snap-1.1",
+        "subq-snap-1.2",
+        "subq-snap-latest",
+        "subq-snap-preview"
+      ]
+    }
+  },
+  {
+    "name": "tokenizer_calibration",
+    "passed": true,
+    "details": "local=7945, api=7898, ratio=0.9817",
+    "cost_usd": 0.0,
+    "extra": {
+      "local_tokens": 7945,
+      "api_prompt_tokens": 7898,
+      "ratio": 0.981738785232235
+    }
+  },
+  {
+    "name": "chat_streaming_reasoning",
+    "passed": true,
+    "details": "answer_ok=True, reasoning_observed=True, reasoning_tokens=23, chunks=(r:1, a:8)",
+    "cost_usd": 4.25e-05,
+    "extra": null
+  },
+  {
+    "name": "responses_stateful_api",
+    "passed": true,
+    "details": "response_id=resp_01a23dae255c7879a1ac281bbc4c526f, recalled_secret=True",
+    "cost_usd": 6.94e-05,
+    "extra": null
+  },
+  {
+    "name": "temperature_restriction",
+    "passed": true,
+    "details": "Rejected as documented: HTTP 400 (invalid_request_error): Unsupported value: 'temperature' must be 1.",
+    "cost_usd": 0.0,
+    "extra": null
+  },
+  {
+    "name": "structured_output_strict",
+    "passed": true,
+    "details": "parsed={'is_prime': True, 'sum_val': 17}",
+    "cost_usd": 2.45e-05,
+    "extra": null
+  },
+  {
+    "name": "tool_calling_roundtrip",
+    "passed": true,
+    "details": "tool_calls=1, final_contains_418=True",
+    "cost_usd": 6.748e-05,
+    "extra": null
+  }
+]

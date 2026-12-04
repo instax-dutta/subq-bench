@@ -1,0 +1,112 @@
+{
+  "rows": [
+    {
+      "task": "dense_global_counting_250k",
+      "effort": "low",
+      "passed": false,
+      "score": 0.33333333333333337,
+      "detail": "pred=700, expected=420, rel_err=66.7%",
+      "prompt_tokens": 248483,
+      "reasoning_tokens": 2103,
+      "answer_tokens": 56,
+      "total_s": 12.149466292001307,
+      "cost_usd": 0.025927800000000004
+    },
+    {
+      "task": "temporal_override_250k",
+      "effort": "low",
+      "passed": true,
+      "score": 1.0,
+      "detail": "$85,000",
+      "prompt_tokens": 246819,
+      "reasoning_tokens": 133,
+      "answer_tokens": 6,
+      "total_s": 7.500355708005372,
+      "cost_usd": 0.0247514
+    },
+    {
+      "task": "swe_ttl_lru_eviction",
+      "effort": "low",
+      "passed": true,
+      "score": 1.0,
+      "detail": ".                                                                        [100%]\n1 passed in 0.01s\n\n",
+      "prompt_tokens": 441,
+      "reasoning_tokens": 3071,
+      "answer_tokens": 339,
+      "total_s": 13.14558254199801,
+      "cost_usd": 0.0017491
+    },
+    {
+      "task": "dense_global_counting_250k",
+      "effort": "high",
+      "passed": false,
+      "score": 0.9952380952380953,
+      "detail": "pred=422, expected=420, rel_err=0.5%",
+      "prompt_tokens": 248483,
+      "reasoning_tokens": 9901,
+      "answer_tokens": 3,
+      "total_s": 41.768202792009106,
+      "cost_usd": 0.029800300000000002
+    },
+    {
+      "task": "temporal_override_250k",
+      "effort": "high",
+      "passed": true,
+      "score": 1.0,
+      "detail": "$85,000",
+      "prompt_tokens": 246819,
+      "reasoning_tokens": 129,
+      "answer_tokens": 6,
+      "total_s": 8.075172459008172,
+      "cost_usd": 0.02322876
+    },
+    {
+      "task": "swe_ttl_lru_eviction",
+      "effort": "high",
+      "passed": true,
+      "score": 1.0,
+      "detail": ".                                                                        [100%]\n1 passed in 0.01s\n\n",
+      "prompt_tokens": 441,
+      "reasoning_tokens": 2192,
+      "answer_tokens": 374,
+      "total_s": 17.12938316600048,
+      "cost_usd": 0.00129254
+    },
+    {
+      "task": "dense_global_counting_250k",
+      "effort": "max",
+      "passed": true,
+      "score": 1.0,
+      "detail": "pred=420, expected=420, rel_err=0.0%",
+      "prompt_tokens": 248483,
+      "reasoning_tokens": 7193,
+      "answer_tokens": 3,
+      "total_s": 32.783774750016164,
+      "cost_usd": 0.028446300000000004
+    },
+    {
+      "task": "temporal_override_250k",
+      "effort": "max",
+      "passed": true,
+      "score": 1.0,
+      "detail": "$85,000",
+      "prompt_tokens": 246819,
+      "reasoning_tokens": 181,
+      "answer_tokens": 6,
+      "total_s": 7.139518624986522,
+      "cost_usd": 0.024775400000000003
+    },
+    {
+      "task": "swe_ttl_lru_eviction",
+      "effort": "max",
+      "passed": true,
+      "score": 1.0,
+      "detail": ".                                                                        [100%]\n1 passed in 0.01s\n\n",
+      "prompt_tokens": 441,
+      "reasoning_tokens": 4929,
+      "answer_tokens": 338,
+      "total_s": 27.33189683299861,
+      "cost_usd": 0.0026776
+    }
+  ]
+}

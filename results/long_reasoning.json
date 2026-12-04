@@ -1,0 +1,58 @@
+{
+  "context_tokens_target": 1000000,
+  "reasoning_effort": "high",
+  "pass_rate": 1.0,
+  "passed": 3,
+  "total": 3,
+  "results": [
+    {
+      "task_id": "temporal_contract_override",
+      "category": "multi_doc_override",
+      "prompt_tokens": 986863,
+      "completion_tokens": 178,
+      "reasoning_tokens": 172,
+      "passed": true,
+      "expected": [
+        "85,000",
+        "85000"
+      ],
+      "answer_excerpt": "$85,000",
+      "ttft_any_s": 18.324853209021967,
+      "total_s": 18.374094625003636,
+      "cost_usd": 0.0987753
+    },
+    {
+      "task_id": "cross_doc_ebitda_reconciliation",
+      "category": "cross_doc_arithmetic",
+      "prompt_tokens": 1018533,
+      "completion_tokens": 98,
+      "reasoning_tokens": 91,
+      "passed": true,
+      "expected": [
+        "70",
+        "70.0"
+      ],
+      "answer_excerpt": "$70.0M",
+      "ttft_any_s": 20.190382332977606,
+      "total_s": 20.245340249995934,
+      "cost_usd": 0.1019023
+    },
+    {
+      "task_id": "audit_contradiction_detection",
+      "category": "contradiction_detection",
+      "prompt_tokens": 1003786,
+      "completion_tokens": 334,
+      "reasoning_tokens": 196,
+      "passed": true,
+      "expected": [
+        "AUDIT-CLAIM-3",
+        "CLAIM-3",
+        "CLAIM 3"
+      ],
+      "answer_excerpt": "**AUDIT-CLAIM-3** is the one directly contradicted.\n\n- **Claim:** Mean API p99 latency stayed below 180ms throughout Q4.\n- **Conflicting evidence:** EVIDENCE-LOG-B records December load-test p99 latency in Region-West at **340ms for four consecutive ",
+      "ttft_any_s": 20.252072333998512,
+      "total_s": 21.214168417005567,
+      "cost_usd": 0.10054560000000001
+    }
+  ]
+}

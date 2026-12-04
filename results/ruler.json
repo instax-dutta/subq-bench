@@ -1,0 +1,517 @@
+{
+  "preset": "scaling",
+  "overall_score": 1.0,
+  "by_context_size": {
+    "128000": 1.0,
+    "512000": 1.0,
+    "1000000": 1.0,
+    "3500000": 1.0
+  },
+  "by_task": {
+    "niah_single": 1.0,
+    "niah_multikey": 1.0,
+    "niah_multivalue": 1.0,
+    "niah_multiquery": 1.0,
+    "variable_tracking": 1.0,
+    "common_words_extraction": 1.0,
+    "qa_distractor": 1.0
+  },
+  "results": [
+    {
+      "task": "niah_single",
+      "context_target": 128000,
+      "trial": 0,
+      "prompt_tokens": 128381,
+      "completion_tokens": 54,
+      "reasoning_tokens": 49,
+      "score": 1.0,
+      "expected": [
+        "8558389"
+      ],
+      "answer_excerpt": "8558389",
+      "ttft_any_s": 3.872223624988692,
+      "total_s": 3.8769986249972135,
+      "cost_usd": 0.0128651
+    },
+    {
+      "task": "niah_multikey",
+      "context_target": 128000,
+      "trial": 0,
+      "prompt_tokens": 126597,
+      "completion_tokens": 49,
+      "reasoning_tokens": 44,
+      "score": 1.0,
+      "expected": [
+        "2787493"
+      ],
+      "answer_excerpt": "2787493",
+      "ttft_any_s": 3.8393932500039227,
+      "total_s": 3.8402287919889204,
+      "cost_usd": 0.012684200000000001
+    },
+    {
+      "task": "niah_multivalue",
+      "context_target": 128000,
+      "trial": 0,
+      "prompt_tokens": 128092,
+      "completion_tokens": 110,
+      "reasoning_tokens": 94,
+      "score": 1.0,
+      "expected": [
+        "150631",
+        "404145",
+        "331192",
+        "387169"
+      ],
+      "answer_excerpt": "150631, 404145, 331192, 387169",
+      "ttft_any_s": 3.768124958995031,
+      "total_s": 3.82930458401097,
+      "cost_usd": 0.012864200000000001
+    },
+    {
+      "task": "niah_multiquery",
+      "context_target": 128000,
+      "trial": 0,
+      "prompt_tokens": 128982,
+      "completion_tokens": 83,
+      "reasoning_tokens": 71,
+      "score": 1.0,
+      "expected": [
+        "736240",
+        "368805",
+        "691678"
+      ],
+      "answer_excerpt": "736240, 368805, 691678",
+      "ttft_any_s": 4.180546708026668,
+      "total_s": 4.260034667007858,
+      "cost_usd": 0.0129397
+    },
+    {
+      "task": "variable_tracking",
+      "context_target": 128000,
+      "trial": 0,
+      "prompt_tokens": 128744,
+      "completion_tokens": 195,
+      "reasoning_tokens": 178,
+      "score": 1.0,
+      "expected": [
+        "VAR_A1",
+        "VAR_B2",
+        "VAR_C3",
+        "VAR_D4"
+      ],
+      "answer_excerpt": "VAR_A1, VAR_B2, VAR_C3, VAR_D4",
+      "ttft_any_s": 5.689503916975809,
+      "total_s": 5.7214724579826,
+      "cost_usd": 0.012971900000000001
+    },
+    {
+      "task": "common_words_extraction",
+      "context_target": 128000,
+      "trial": 0,
+      "prompt_tokens": 128621,
+      "completion_tokens": 1907,
+      "reasoning_tokens": 1894,
+      "score": 1.0,
+      "expected": [
+        "horizon",
+        "zenith",
+        "catalyst",
+        "cascade",
+        "vermilion"
+      ],
+      "answer_excerpt": "cascade, zenith, vermilion, horizon, catalyst",
+      "ttft_any_s": 9.341985250008292,
+      "total_s": 9.364930917014135,
+      "cost_usd": 0.0138156
+    },
+    {
+      "task": "qa_distractor",
+      "context_target": 128000,
+      "trial": 0,
+      "prompt_tokens": 128995,
+      "completion_tokens": 118,
+      "reasoning_tokens": 111,
+      "score": 1.0,
+      "expected": [
+        "RACK-5876"
+      ],
+      "answer_excerpt": "RACK-5876",
+      "ttft_any_s": 4.011017709010048,
+      "total_s": 4.018344625015743,
+      "cost_usd": 0.0129585
+    },
+    {
+      "task": "niah_single",
+      "context_target": 512000,
+      "trial": 0,
+      "prompt_tokens": 510989,
+      "completion_tokens": 28,
+      "reasoning_tokens": 23,
+      "score": 1.0,
+      "expected": [
+        "4726857"
+      ],
+      "answer_excerpt": "4726857",
+      "ttft_any_s": 9.832751958019799,
+      "total_s": 9.884462458023336,
+      "cost_usd": 0.0511129
+    },
+    {
+      "task": "niah_multikey",
+      "context_target": 512000,
+      "trial": 0,
+      "prompt_tokens": 511125,
+      "completion_tokens": 68,
+      "reasoning_tokens": 63,
+      "score": 1.0,
+      "expected": [
+        "8252434"
+      ],
+      "answer_excerpt": "8252434",
+      "ttft_any_s": 10.699035750003532,
+      "total_s": 10.710698832990602,
+      "cost_usd": 0.0511465
+    },
+    {
+      "task": "niah_multivalue",
+      "context_target": 512000,
+      "trial": 0,
+      "prompt_tokens": 507613,
+      "completion_tokens": 97,
+      "reasoning_tokens": 81,
+      "score": 1.0,
+      "expected": [
+        "138375",
+        "133696",
+        "967465",
+        "777501"
+      ],
+      "answer_excerpt": "138375, 133696, 967465, 777501",
+      "ttft_any_s": 10.267024332977599,
+      "total_s": 10.34459224998136,
+      "cost_usd": 0.0508098
+    },
+    {
+      "task": "niah_multiquery",
+      "context_target": 512000,
+      "trial": 0,
+      "prompt_tokens": 507401,
+      "completion_tokens": 39,
+      "reasoning_tokens": 29,
+      "score": 1.0,
+      "expected": [
+        "504582",
+        "627890",
+        "327187"
+      ],
+      "answer_excerpt": "504582,627890,327187",
+      "ttft_any_s": 9.510848291014554,
+      "total_s": 9.528270833019633,
+      "cost_usd": 0.05075960000000001
+    },
+    {
+      "task": "variable_tracking",
+      "context_target": 512000,
+      "trial": 0,
+      "prompt_tokens": 512097,
+      "completion_tokens": 214,
+      "reasoning_tokens": 197,
+      "score": 1.0,
+      "expected": [
+        "VAR_A1",
+        "VAR_B2",
+        "VAR_C3",
+        "VAR_D4"
+      ],
+      "answer_excerpt": "VAR_A1, VAR_B2, VAR_C3, VAR_D4",
+      "ttft_any_s": 10.616153208015021,
+      "total_s": 10.716707957995823,
+      "cost_usd": 0.05131670000000001
+    },
+    {
+      "task": "common_words_extraction",
+      "context_target": 512000,
+      "trial": 0,
+      "prompt_tokens": 511348,
+      "completion_tokens": 140,
+      "reasoning_tokens": 125,
+      "score": 1.0,
+      "expected": [
+        "paragon",
+        "horizon",
+        "solstice",
+        "catalyst",
+        "vermilion"
+      ],
+      "answer_excerpt": "horizon, paragon, vermilion, solstice, catalyst",
+      "ttft_any_s": 11.70025983301457,
+      "total_s": 11.890341040998464,
+      "cost_usd": 0.0512048
+    },
+    {
+      "task": "qa_distractor",
+      "context_target": 512000,
+      "trial": 0,
+      "prompt_tokens": 514838,
+      "completion_tokens": 106,
+      "reasoning_tokens": 99,
+      "score": 1.0,
+      "expected": [
+        "RACK-5130"
+      ],
+      "answer_excerpt": "RACK-5130",
+      "ttft_any_s": 11.172188291995553,
+      "total_s": 11.355331291997572,
+      "cost_usd": 0.0515368
+    },
+    {
+      "task": "niah_single",
+      "context_target": 1000000,
+      "trial": 0,
+      "prompt_tokens": 1004673,
+      "completion_tokens": 55,
+      "reasoning_tokens": 50,
+      "score": 1.0,
+      "expected": [
+        "6157727"
+      ],
+      "answer_excerpt": "6157727",
+      "ttft_any_s": 19.225329582986888,
+      "total_s": 19.295122541981982,
+      "cost_usd": 0.10049480000000001
+    },
+    {
+      "task": "niah_multikey",
+      "context_target": 1000000,
+      "trial": 0,
+      "prompt_tokens": 1000269,
+      "completion_tokens": 48,
+      "reasoning_tokens": 43,
+      "score": 1.0,
+      "expected": [
+        "7184957"
+      ],
+      "answer_excerpt": "7184957",
+      "ttft_any_s": 20.558061124989763,
+      "total_s": 20.636364041012712,
+      "cost_usd": 0.10005090000000001
+    },
+    {
+      "task": "niah_multivalue",
+      "context_target": 1000000,
+      "trial": 0,
+      "prompt_tokens": 997281,
+      "completion_tokens": 267,
+      "reasoning_tokens": 251,
+      "score": 1.0,
+      "expected": [
+        "135977",
+        "714317",
+        "642953",
+        "679043"
+      ],
+      "answer_excerpt": "135977, 714317, 642953, 679043",
+      "ttft_any_s": 25.23511941698962,
+      "total_s": 25.4785078339919,
+      "cost_usd": 0.09986160000000001
+    },
+    {
+      "task": "niah_multiquery",
+      "context_target": 1000000,
+      "trial": 0,
+      "prompt_tokens": 996522,
+      "completion_tokens": 60,
+      "reasoning_tokens": 48,
+      "score": 1.0,
+      "expected": [
+        "774590",
+        "275631",
+        "388538"
+      ],
+      "answer_excerpt": "774590, 275631, 388538",
+      "ttft_any_s": 21.52538954198826,
+      "total_s": 21.58635499997763,
+      "cost_usd": 0.09968220000000001
+    },
+    {
+      "task": "variable_tracking",
+      "context_target": 1000000,
+      "trial": 0,
+      "prompt_tokens": 1000194,
+      "completion_tokens": 204,
+      "reasoning_tokens": 187,
+      "score": 1.0,
+      "expected": [
+        "VAR_A1",
+        "VAR_B2",
+        "VAR_C3",
+        "VAR_D4"
+      ],
+      "answer_excerpt": "VAR_A1,VAR_B2,VAR_C3,VAR_D4",
+      "ttft_any_s": 19.878052624990232,
+      "total_s": 19.954568332992494,
+      "cost_usd": 0.10012140000000001
+    },
+    {
+      "task": "common_words_extraction",
+      "context_target": 1000000,
+      "trial": 0,
+      "prompt_tokens": 992669,
+      "completion_tokens": 2125,
+      "reasoning_tokens": 2111,
+      "score": 1.0,
+      "expected": [
+        "monolith",
+        "meridian",
+        "horizon",
+        "cascade",
+        "zenith"
+      ],
+      "answer_excerpt": "horizon, cascade, meridian, monolith, zenith",
+      "ttft_any_s": 63.736646375007695,
+      "total_s": 63.91899408400059,
+      "cost_usd": 0.10032940000000001
+    },
+    {
+      "task": "qa_distractor",
+      "context_target": 1000000,
+      "trial": 0,
+      "prompt_tokens": 982315,
+      "completion_tokens": 110,
+      "reasoning_tokens": 103,
+      "score": 1.0,
+      "expected": [
+        "RACK-2522"
+      ],
+      "answer_excerpt": "RACK-2522",
+      "ttft_any_s": 21.362575000006473,
+      "total_s": 21.42736962501658,
+      "cost_usd": 0.0982865
+    },
+    {
+      "task": "niah_single",
+      "context_target": 3500000,
+      "trial": 0,
+      "prompt_tokens": 3484291,
+      "completion_tokens": 35,
+      "reasoning_tokens": 30,
+      "score": 1.0,
+      "expected": [
+        "5313778"
+      ],
+      "answer_excerpt": "5313778",
+      "ttft_any_s": 64.2291695830063,
+      "total_s": 64.27147337500355,
+      "cost_usd": 0.34844660000000005
+    },
+    {
+      "task": "niah_multikey",
+      "context_target": 3500000,
+      "trial": 0,
+      "prompt_tokens": 3534743,
+      "completion_tokens": 60,
+      "reasoning_tokens": 55,
+      "score": 1.0,
+      "expected": [
+        "5880094"
+      ],
+      "answer_excerpt": "5880094",
+      "ttft_any_s": 67.76651295900228,
+      "total_s": 67.78803208400495,
+      "cost_usd": 0.35350430000000005
+    },
+    {
+      "task": "niah_multivalue",
+      "context_target": 3500000,
+      "trial": 0,
+      "prompt_tokens": 3453024,
+      "completion_tokens": 149,
+      "reasoning_tokens": 133,
+      "score": 1.0,
+      "expected": [
+        "244326",
+        "491323",
+        "330632",
+        "466250"
+      ],
+      "answer_excerpt": "244326, 491323, 330632, 466250",
+      "ttft_any_s": 62.8861020829936,
+      "total_s": 63.186087500012945,
+      "cost_usd": 0.34537690000000004
+    },
+    {
+      "task": "niah_multiquery",
+      "context_target": 3500000,
+      "trial": 0,
+      "prompt_tokens": 3475051,
+      "completion_tokens": 53,
+      "reasoning_tokens": 41,
+      "score": 1.0,
+      "expected": [
+        "886479",
+        "111487",
+        "729156"
+      ],
+      "answer_excerpt": "886479, 111487, 729156",
+      "ttft_any_s": 67.27720533299726,
+      "total_s": 67.30503270801273,
+      "cost_usd": 0.34753160000000005
+    },
+    {
+      "task": "variable_tracking",
+      "context_target": 3500000,
+      "trial": 0,
+      "prompt_tokens": 3541263,
+      "completion_tokens": 240,
+      "reasoning_tokens": 223,
+      "score": 1.0,
+      "expected": [
+        "VAR_A1",
+        "VAR_B2",
+        "VAR_C3",
+        "VAR_D4"
+      ],
+      "answer_excerpt": "VAR_A1, VAR_B2, VAR_C3, VAR_D4",
+      "ttft_any_s": 63.92541966601857,
+      "total_s": 64.09307958302088,
+      "cost_usd": 0.35424630000000007
+    },
+    {
+      "task": "common_words_extraction",
+      "context_target": 3500000,
+      "trial": 0,
+      "prompt_tokens": 3447263,
+      "completion_tokens": 2628,
+      "reasoning_tokens": 2614,
+      "score": 1.0,
+      "expected": [
+        "horizon",
+        "paragon",
+        "catalyst",
+        "monolith",
+        "dynamo"
+      ],
+      "answer_excerpt": "paragon, horizon, dynamo, monolith, catalyst",
+      "ttft_any_s": 89.72525595800835,
+      "total_s": 89.8433204999892,
+      "cost_usd": 0.3460403
+    },
+    {
+      "task": "qa_distractor",
+      "context_target": 3500000,
+      "trial": 0,
+      "prompt_tokens": 3529501,
+      "completion_tokens": 100,
+      "reasoning_tokens": 93,
+      "score": 1.0,
+      "expected": [
+        "RACK-4238"
+      ],
+      "answer_excerpt": "RACK-4238",
+      "ttft_any_s": 65.42324441697565,
+      "total_s": 65.44973424999625,
+      "cost_usd": 0.35300010000000004
+    }
+  ]
+}

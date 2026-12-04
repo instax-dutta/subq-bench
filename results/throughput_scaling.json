@@ -1,0 +1,183 @@
+{
+  "preset": "standard",
+  "samples": [
+    {
+      "target_tokens": 4000,
+      "prompt_tokens": 4134,
+      "cached_tokens": 0,
+      "completion_tokens": 619,
+      "reasoning_tokens": 347,
+      "answer_tokens": 272,
+      "ttft_any_s": 4.084250541985966,
+      "ttft_reasoning_s": 4.084250541985966,
+      "ttft_answer_s": 4.084250541985966,
+      "total_s": 5.135052833007649,
+      "tps_completion": 589.0737061470943,
+      "tps_answer_only": 258.84983533442596,
+      "tps_end_to_end": 120.54403725335108,
+      "cost_usd": 0.0007229000000000001,
+      "run_kind": "cold"
+    },
+    {
+      "target_tokens": 32000,
+      "prompt_tokens": 31879,
+      "cached_tokens": 0,
+      "completion_tokens": 909,
+      "reasoning_tokens": 574,
+      "answer_tokens": 335,
+      "ttft_any_s": 5.247646292002173,
+      "ttft_reasoning_s": 5.247646292002173,
+      "ttft_answer_s": 5.247646292002173,
+      "total_s": 6.543545916996663,
+      "tps_completion": 701.4432155606687,
+      "tps_answer_only": 258.5076757016766,
+      "tps_end_to_end": 138.9155072082401,
+      "cost_usd": 0.0036424,
+      "run_kind": "cold"
+    },
+    {
+      "target_tokens": 128000,
+      "prompt_tokens": 128773,
+      "cached_tokens": 0,
+      "completion_tokens": 592,
+      "reasoning_tokens": 275,
+      "answer_tokens": 317,
+      "ttft_any_s": 5.360366125009023,
+      "ttft_reasoning_s": 5.360366125009023,
+      "ttft_answer_s": 5.360366125009023,
+      "total_s": 8.506195499998285,
+      "tps_completion": 188.18566725413095,
+      "tps_answer_only": 100.76833871547215,
+      "tps_end_to_end": 69.59633128583977,
+      "cost_usd": 0.0131733,
+      "run_kind": "cold"
+    },
+    {
+      "target_tokens": 512000,
+      "prompt_tokens": 510670,
+      "cached_tokens": 0,
+      "completion_tokens": 395,
+      "reasoning_tokens": 28,
+      "answer_tokens": 367,
+      "ttft_any_s": 10.450320457981434,
+      "ttft_reasoning_s": 22.48552008299157,
+      "ttft_answer_s": 10.450320457981434,
+      "total_s": 22.5096343329933,
+      "tps_completion": 32.7547656602985,
+      "tps_answer_only": 30.432908853998864,
+      "tps_end_to_end": 17.548041614386964,
+      "cost_usd": 0.0512645,
+      "run_kind": "cold"
+    },
+    {
+      "target_tokens": 1000000,
+      "prompt_tokens": 1013295,
+      "cached_tokens": 0,
+      "completion_tokens": 736,
+      "reasoning_tokens": 442,
+      "answer_tokens": 294,
+      "ttft_any_s": 28.17604391698842,
+      "ttft_reasoning_s": 36.331432874983875,
+      "ttft_answer_s": 28.17604391698842,
+      "total_s": 36.35805320797954,
+      "tps_completion": 89.95345444185453,
+      "tps_answer_only": 35.932494029762545,
+      "tps_end_to_end": 20.243108061640367,
+      "cost_usd": 0.1016975,
+      "run_kind": "cold"
+    },
+    {
+      "target_tokens": 2000000,
+      "prompt_tokens": 2033234,
+      "cached_tokens": 0,
+      "completion_tokens": 787,
+      "reasoning_tokens": 414,
+      "answer_tokens": 373,
+      "ttft_any_s": 48.9134600830148,
+      "ttft_reasoning_s": 65.63448441700893,
+      "ttft_answer_s": 48.9134600830148,
+      "total_s": 65.65662662501563,
+      "tps_completion": 47.00425084023277,
+      "tps_answer_only": 22.27774531563764,
+      "tps_end_to_end": 11.986604253897923,
+      "cost_usd": 0.20371690000000003,
+      "run_kind": "cold"
+    },
+    {
+      "target_tokens": 3500000,
+      "prompt_tokens": 3524901,
+      "cached_tokens": 0,
+      "completion_tokens": 475,
+      "reasoning_tokens": 131,
+      "answer_tokens": 344,
+      "ttft_any_s": 65.7096775409882,
+      "ttft_reasoning_s": 80.95539312501205,
+      "ttft_answer_s": 65.7096775409882,
+      "total_s": 80.98182700001053,
+      "tps_completion": 31.1023671732982,
+      "tps_answer_only": 22.524661700241225,
+      "tps_end_to_end": 5.865513505887416,
+      "cost_usd": 0.35272760000000003,
+      "run_kind": "cold"
+    }
+  ],
+  "scaling_fit": {
+    "fitted": true,
+    "points": 5,
+    "exponent_alpha": 0.8050073304703977,
+    "r_squared": 0.9673116401422734,
+    "interpretation": "sublinear/linear (consistent with SSA)"
+  },
+  "burst_tps": [
+    {
+      "reasoning_effort": "low",
+      "completion_tokens": 6000,
+      "reasoning_tokens": 6000,
+      "answer_tokens": 0,
+      "ttft_any_s": 20.66545737499837,
+      "ttft_answer_s": null,
+      "total_s": 20.667381999985082,
+      "tps_completion": 3117490.441732676,
+      "tps_answer_only": null,
+      "tps_end_to_end": 290.3125320857925,
+      "cost_usd": 0.0030135
+    },
+    {
+      "reasoning_effort": "high",
+      "completion_tokens": 6000,
+      "reasoning_tokens": 6000,
+      "answer_tokens": 0,
+      "ttft_any_s": 25.008578334003687,
+      "ttft_answer_s": null,
+      "total_s": 25.01510774999042,
+      "tps_completion": 918918.3247308518,
+      "tps_answer_only": null,
+      "tps_end_to_end": 239.85505319289692,
+      "cost_usd": 0.0030135
+    }
+  ],
+  "caching": {
+    "cold_prompt_tokens": 99485,
+    "cold_cached_tokens": 0,
+    "cold_ttft_s": 3.210673666995717,
+    "cold_cost_usd": 0.0099715,
+    "warm_prompt_tokens": 99484,
+    "warm_cached_tokens": 99456,
+    "warm_cache_hit_ratio": 0.9997185477061638,
+    "warm_ttft_s": 2.264169625006616,
+    "warm_cost_usd": 0.00100786
+  },
+  "boundary": {
+    "near_4m": {
+      "accepted": false,
+      "status_code": 429,
+      "error": "Tokens per minute limit exceeded for model 'subq-savant-1.4'"
+    },
+    "over_4m": {
+      "rejected": false,
+      "status_code": 429,
+      "error_type": "rate_limit_error",
+      "message": "Tokens per minute limit exceeded for model 'subq-savant-1.4'"
+    }
+  }
+}
