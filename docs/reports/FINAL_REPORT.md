@@ -33,7 +33,7 @@ Three measurement traps showed up early in smoke testing and shaped the rest of 
 
 ## Prefill scaling and TTFT
 
-![TTFT and subquadratic scaling vs context length](charts/01_ttft_scaling_xy.png)
+![TTFT and subquadratic scaling vs context length](../../charts/01_ttft_scaling_xy.png)
 
 Cold uncached TTFT measurements from `throughput_scaling.json` (`reasoning_effort="low"`, `max_tokens=2500`):
 
@@ -59,7 +59,7 @@ Every request at 3,500,000 target tokens (9 out of 9 runs spanning 3,447,263 to 
 
 ## Output speed and reasoning budget behavior
 
-![Output throughput vs context length](charts/02_throughput_tps_xy.png)
+![Output throughput vs context length](../../charts/02_throughput_tps_xy.png)
 
 In dedicated short-context burst runs (`max_tokens=8000`) asking for a 900-word essay on Raft consensus, visible streaming reached 247.9 tok/s at `low` effort (1,038 answer tokens across 389 chunks, 527 reasoning tokens, 8.93s total) and 203.4 tok/s at `high` effort (1,133 answer tokens across 407 chunks, 751 reasoning tokens, 9.77s total). On the 4K scaling run, answer streaming reached 258.8 tok/s. When a glossary prompt pushed the model through 6,000 reasoning tokens before hitting `max_tokens`, total generation speed reached 290.3 tok/s (`low`, 20.67s) and 239.9 tok/s (`high`, 25.02s). At 512K to 3.52M context lengths, answer streaming slowed to 22.3 to 35.9 tok/s. None of the tests reached 386 tok/s.
 
@@ -67,7 +67,7 @@ Because reasoning cannot be turned off and shares `max_tokens` with the final re
 
 ## Long-context accuracy across synthetic and public benchmarks
 
-![Accuracy across context and benchmarks vs claims](charts/03_accuracy_vs_claims_xy.png)
+![Accuracy across context and benchmarks vs claims](../../charts/03_accuracy_vs_claims_xy.png)
 
 On our 7-task RULER suite (`niah_single`, `niah_multikey`, `niah_multivalue`, `niah_multiquery`, `variable_tracking`, `common_words_extraction`, `qa_distractor`) at `reasoning_effort="low"` and `max_tokens=4096`, `subq-savant-1.4` scored 28/28 (100.0%) across 128K, 512K, 1M, and 3.5M tokens, including 100% on the 16K/64K smoke set. At 3.45M to 3.54M tokens, TTFT stayed between 62.89s and 67.77s for six tasks and reached 89.73s on `common_words_extraction` (2,614 reasoning tokens).
 
@@ -87,7 +87,7 @@ On 3 synthetic multi-document reasoning tasks at 1M tokens (contract addendum ov
 
 ## Reasoning effort frontier
 
-![Reasoning effort trade-off across low, high, and max](charts/05_effort_frontier_xy.png)
+![Reasoning effort trade-off across low, high, and max](../../charts/05_effort_frontier_xy.png)
 
 Testing `low`, `high`, and `max` effort (`max_tokens=16000`) on three tasks showed where extra reasoning pays off:
 
@@ -101,7 +101,7 @@ Testing `low`, `high`, and `max` effort (`max_tokens=16000`) on three tasks show
 
 ## Multi-turn caching, concurrency, and 1M coding features
 
-![409K-token 6-turn agent loop latency and caching cost](charts/04_agent_loop_caching_xy.png)
+![409K-token 6-turn agent loop latency and caching cost](../../charts/04_agent_loop_caching_xy.png)
 
 In a 6-turn Q&A loop over a 409,147-token corpus, both `/v1/chat/completions` and stateful `/v1/responses` (`previous_response_id`) scored 6/6, recalling all five earlier facts on turn 6. On Chat Completions, turn 1 cost $0.04093 (14.75s), while turns 2 through 6 hit 99.97% to 99.99% prefix caching (409,088 to 409,216 cached tokens), cutting cost to $0.00411 to $0.00415 per turn and latency to 5.59s to 7.59s. On `/v1/responses`, every stateful turn still reported ~409,200 `prompt_tokens` served from the prefix cache (99.96% to 99.99% cached, $0.00411 to $0.00416 per turn).
 
