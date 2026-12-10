@@ -1,6 +1,5 @@
 # subq-bench: independent benchmark of SubQ Savant (`subq-savant-1.4`)
 
-[![CI](https://github.com/instax-dutta/subq-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/instax-dutta/subq-bench/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](pyproject.toml)
 
@@ -140,7 +139,6 @@ subq-bench/
 ├── pyproject.toml                    # Package metadata, keywords, and optional extras
 ├── .env.example                      # Placeholder environment config, no secrets
 ├── .github/
-│   ├── workflows/ci.yml              # Offline test matrix on Python 3.11 to 3.13
 │   ├── ISSUE_TEMPLATE/bug_report.md  # Bug report form
 │   └── PULL_REQUEST_TEMPLATE.md      # Pull request checklist
 ├── docs/

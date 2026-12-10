@@ -7,11 +7,16 @@ All notable changes to subq-bench are recorded here. Dates use ISO 8601 and vers
 ### Added
 
 - MIT `LICENSE`, `CITATION.cff`, `llms.txt`, `CONTRIBUTING.md`, `SECURITY.md`, and this changelog
-- GitHub Actions CI, Dependabot, and pull request and issue templates under `.github/`
+- Pull request and issue templates under `.github/`
+
+### Removed
+
+- GitHub Actions CI workflow and Dependabot configuration, at the maintainer request, to stop automated workflow and update notification email. Offline tests still run locally with `uv run pytest -v`
 - PyPI metadata in `pyproject.toml`: license, authors, keywords, classifiers, and project URLs
 
 ### Changed
 
+- Redacted the internal Docker host name and local absolute paths from the archived reports and result files, and rewrote commit author emails to the GitHub noreply address
 - Moved `FINAL_REPORT.md` and `INVESTIGATIVE_REPORT.md` into `docs/reports/` and updated every relative link
 - Rewrote `README.md` with answer-first headings, a claim-versus-measured table, a frequently asked questions section, reproduction steps, and citation instructions
 
