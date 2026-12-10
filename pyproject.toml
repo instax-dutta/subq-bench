@@ -1,8 +1,43 @@
 [project]
 name = "subq-bench"
 version = "0.1.0"
-description = "Independent benchmark & verification suite for SubQ Savant (subq-savant-1.4)"
+description = "Independent benchmark of SubQ Savant (subq-savant-1.4): 4M context, subquadratic scaling, RULER, DeepSWE, LongBench-v2, TTFT, throughput, and cost"
 readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "instax-dutta" }]
+keywords = [
+    "llm-benchmark",
+    "long-context",
+    "long-context-llm",
+    "context-window",
+    "ruler-benchmark",
+    "longbench",
+    "deep-swe",
+    "swe-bench",
+    "subq-savant",
+    "sparse-attention",
+    "subquadratic-attention",
+    "inference-benchmarking",
+    "llm-evaluation",
+    "token-throughput",
+    "ttft",
+    "prefix-caching",
+    "openai-compatible",
+    "benchmark-suite",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Software Development :: Testing",
+]
 requires-python = ">=3.11"
 dependencies = [
     "httpx>=0.27.0",
@@ -28,6 +63,12 @@ dev = [
 
 [project.scripts]
 subq-bench = "subq_bench.cli:app"
+
+[project.urls]
+Homepage = "https://github.com/instax-dutta/subq-bench"
+Repository = "https://github.com/instax-dutta/subq-bench"
+Issues = "https://github.com/instax-dutta/subq-bench/issues"
+Changelog = "https://github.com/instax-dutta/subq-bench/blob/main/CHANGELOG.md"
 
 [build-system]
 requires = ["hatchling"]

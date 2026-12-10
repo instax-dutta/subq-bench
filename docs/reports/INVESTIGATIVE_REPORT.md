@@ -3,8 +3,8 @@
 **Date:** December 4, 2026  
 **Target Model:** `subq-savant-1.4` (`https://api.subq.ai/v1`)  
 **Account Tier Tested:** `$15.00` free signup credit tier  
-**Total Tracked Spend:** **`$7.26686`** (`216` local harness requests in [results/ledger.jsonl](results/ledger.jsonl)), **`$1.0622`** (`13` containerized DeepSWE runs on `pelican`: `12`-task batch `$1.0196` + `1`-task `step_limit=40` smoke `$0.0426` in [results/deepswe_12.json](results/deepswe_12.json)), plus `~$0.35` standalone probes (**`~$8.68` total estimated spend** across `142.5M+` input tokens out of `$15.00`).  
-**Harness Repository:** [README.md](README.md) · [src/subq_bench/](src/subq_bench/)
+**Total Tracked Spend:** **`$7.26686`** (`216` local harness requests in [results/ledger.jsonl](../../results/ledger.jsonl)), **`$1.0622`** (`13` containerized DeepSWE runs on `pelican`: `12`-task batch `$1.0196` + `1`-task `step_limit=40` smoke `$0.0426` in [results/deepswe_12.json](../../results/deepswe_12.json)), plus `~$0.35` standalone probes (**`~$8.68` total estimated spend** across `142.5M+` input tokens out of `$15.00`).  
+**Harness Repository:** [README.md](../../README.md) · [src/subq_bench/](../../src/subq_bench/)
 
 ---
 
@@ -47,7 +47,7 @@ Building an honest long-context benchmark uncovered three measurement traps that
 
 ## 3. Subquadratic Scaling (SSA) & Cold TTFT Curve
 
-Source: [results/throughput_scaling.json](results/throughput_scaling.json) (cold runs, `cached_tokens = 0`, `reasoning_effort = "low"`, `max_tokens = 2500`).
+Source: [results/throughput_scaling.json](../../results/throughput_scaling.json) (cold runs, `cached_tokens = 0`, `reasoning_effort = "low"`, `max_tokens = 2500`).
 
 | Target Tokens | Actual `prompt_tokens` | `completion_tokens` (`reason` / `ans`) | `ttft_answer_s` | `total_s` | `tps_answer_only` | `tps_end_to_end` | Cost (USD) |
 |---:|---:|---:|---:|---:|---:|---:|---:|
@@ -69,7 +69,7 @@ Source: [results/throughput_scaling.json](results/throughput_scaling.json) (cold
 
 Although documentation specifies `5,000,000` input TPM and `5,000,000` concurrent input tokens for `subq-savant-1.4`:
 1. A standalone `3,850,000`-token probe after `4+` minutes of zero traffic returned `HTTP 429 (rate_limit_error): Input tokens per minute limit exceeded for model 'subq-savant-1.4'` with empty rate-limit headers (`{}`).
-2. Both `boundary.near_4m` (`3,960,000`) and `boundary.over_4m` (`4,080,000`) in [throughput_scaling.json](results/throughput_scaling.json) likewise returned `HTTP 429`.
+2. Both `boundary.near_4m` (`3,960,000`) and `boundary.over_4m` (`4,080,000`) in [throughput_scaling.json](../../results/throughput_scaling.json) likewise returned `HTTP 429`.
 3. `3,500,000` (`3,447,263–3,541,263` actual tokens) succeeded across **9/9** independent calls (a standalone probe, `cold_scale_3500000`, and all 7 `3.5M` RULER tasks when paced at `65s / 3.4M`).
 
 **Takeaway:** On the `$15` signup tier, the practical single-request limit is **~`3.5M` tokens**, not `4.0M`.
@@ -78,7 +78,7 @@ Although documentation specifies `5,000,000` input TPM and `5,000,000` concurren
 
 ## 5. Sparse Attention (`SSA`) Stress Tests & Effort Pareto Frontier
 
-### SSA Stress Suite ([results/ssa_stress.json](results/ssa_stress.json))
+### SSA Stress Suite ([results/ssa_stress.json](../../results/ssa_stress.json))
 Tested 4 failure modes hypothesized for sparse routing at `128K` and `1M` (`reasoning_effort="high"`, `max_tokens=8000`):
 
 | Task | `128K` Score (`prompt_tokens`, `total_s`) | `1M` Score (`prompt_tokens`, `total_s`) | Notes |
@@ -88,7 +88,7 @@ Tested 4 failure modes hypothesized for sparse routing at `128K` and `1M` (`reas
 | **Near-Duplicate Code** (`15` versions, `v11=0.082`) | **100%** (`128,373`, `7.49s`) | **100%** (`1,005,396`, `18.81s`) | Isolated `compute_fee_v11` (`0.082`) cleanly |
 | **Last-Write-Wins** (`25` sequential overwrites) | **100%** (`129,181`, `4.79s`) | **100%** (`992,797`, `16.70s`) | Exact `#13` and final `#25` tokens |
 
-### `reasoning_effort` Pareto Frontier ([results/effort_frontier.json](results/effort_frontier.json))
+### `reasoning_effort` Pareto Frontier ([results/effort_frontier.json](../../results/effort_frontier.json))
 Running the same 3 tasks (`dense_global_counting` @ `250K`, `temporal_override` @ `250K`, and `swe_ttl_lru_eviction`) across `low`, `high`, and `max` (`max_tokens=16000`) exposed **when reasoning effort actually matters**:
 
 | Task | `low` | `high` | `max` |
@@ -103,24 +103,24 @@ Running the same 3 tasks (`dense_global_counting` @ `250K`, `temporal_override` 
 
 ## 6. Long-Context Benchmarks: RULER, Synthetic Reasoning, LongBench-v2 & AA-LCR
 
-### RULER Suite ([results/ruler.json](results/ruler.json))
+### RULER Suite ([results/ruler.json](../../results/ruler.json))
 **28/28 (100.0%)** across all 7 categories (`niah_single`, `niah_multikey`, `niah_multivalue`, `niah_multiquery`, `variable_tracking`, `common_words_extraction`, `qa_distractor`):
 - `128K` (`126,597–128,995` tok): **7/7 (100.0%)**, TTFT `3.77s–9.34s`
 - `512K` (`507,401–514,838` tok): **7/7 (100.0%)**, TTFT `9.51s–11.70s`
 - `1.0M` (`982,315–1,004,673` tok): **7/7 (100.0%)**, TTFT `19.23s–25.24s` (`common_words_extraction`: `63.74s`)
 - `3.5M` (`3,447,263–3,541,263` tok): **7/7 (100.0%)**, TTFT `62.89s–67.77s` (`common_words_extraction`: `89.73s`)
 
-### Synthetic 1M Multi-Document Reasoning ([results/long_reasoning.json](results/long_reasoning.json))
+### Synthetic 1M Multi-Document Reasoning ([results/long_reasoning.json](../../results/long_reasoning.json))
 **3/3 (100.0%)** at `986,863–1,018,533` tokens (`18.37s–21.21s`, `$0.3012`): passed temporal contract addendum override (`$85,000`), superseded-draft EBITDA reconciliation (`$70.0M`), and audit-vs-telemetry contradiction detection (`AUDIT-CLAIM-3`).
 
-### Official Hugging Face `zai-org/LongBench-v2` (24-Item Balanced Sample) ([results/hf_longbench_v2.json](results/hf_longbench_v2.json))
+### Official Hugging Face `zai-org/LongBench-v2` (24-Item Balanced Sample) ([results/hf_longbench_v2.json](../../results/hf_longbench_v2.json))
 Evaluated 8 `short`, 8 `medium`, and 8 `long` (up to `1,196,671` tokens) real multiple-choice questions (`reasoning_effort="high"`, `max_tokens=8000`, total `$0.49297`):
 - **Overall:** **15/24 (62.5%)** (comparable to SubQ's published `68%` across all 503 tasks).
 - **By Length:** `short` **4/8 (50.0%)**, `medium` **5/8 (62.5%)** (includes 1 reasoning-budget exhaustion at `8000/8000` on `670cf1c0bb02136c067d26e5`), `long` **6/8 (75.0%)**.
 - **By Difficulty:** `easy` **8/8 (100.0%)**, `hard` **7/16 (43.8%)**.
 - **By Domain:** `Code Repository Understanding` **2/2 (100.0%)** (at `670,640` & `1,196,671` tok), `Long In-context Learning` **3/3 (100.0%)**, `Long-dialogue History` **1/1 (100.0%)**, `Multi-Document QA` **4/8 (50.0%)**, `Single-Document QA` **5/10 (50.0%)**.
 
-### Official Hugging Face `ArtificialAnalysis/AA-LCR` (40-Item Sample) ([results/hf_aalcr.json](results/hf_aalcr.json))
+### Official Hugging Face `ArtificialAnalysis/AA-LCR` (40-Item Sample) ([results/hf_aalcr.json](../../results/hf_aalcr.json))
 Evaluated 40 real open-ended questions grouped by `document_set_id` (`71K–112K` tokens/set, total `$0.14623` thanks to `2,373,888` cached tokens out of `3,454,315` input tokens = **68.7% cache rate**):
 - **Automated Strict String Match:** `21/40 (52.5%)`.
 - **Line-by-Line Excerpt Audit:**
@@ -134,7 +134,7 @@ Evaluated 40 real open-ended questions grouped by `document_set_id` (`71K–112K
 
 ## 7. Production Engineering: 1M Padded SWE, Multi-Turn Agents & Concurrency
 
-### 1M-Padded "Lost-in-the-Codebase" SWE & Long Features ([results/padded_swe_1m.json](results/padded_swe_1m.json))
+### 1M-Padded "Lost-in-the-Codebase" SWE & Long Features ([results/padded_swe_1m.json](../../results/padded_swe_1m.json))
 Burying each buggy multi-file Python repository inside **`~1.14M` tokens** (`1,137,541–1,137,873` tokens) of distractor Python service modules in a single request (`reasoning_effort="high"`, `max_tokens=8000`):
 - `ledger_idempotency_rounding`: **PASS** (`28.85s`, `987` reason tok, `$0.1146`)
 - `dag_scheduler_cycle_priority`: **PASS** (`31.54s`, `1,991` reason tok, `$0.1149`)
@@ -142,13 +142,13 @@ Burying each buggy multi-file Python repository inside **`~1.14M` tokens** (`1,1
 - **`1M` Strict `json_schema` (`1,002,423` tok):** **PASS** (exact schema + values extracted)
 - **`1M` Tool Calling (`1,002,710` tok):** **PASS** (`lookup_inventory(sku="SKU-772", warehouse="EAST-4")`)
 
-### 6-Turn Agentic Loop at `409K` Tokens ([results/agent_loop.json](results/agent_loop.json))
+### 6-Turn Agentic Loop at `409K` Tokens ([results/agent_loop.json](../../results/agent_loop.json))
 Comparing stateless `/v1/chat/completions` vs stateful `/v1/responses` (`previous_response_id`) across 6 turns over a shared `409,147`-token corpus:
 - **Accuracy:** **6/6 (100%)** on both endpoints, including Turn 6 recalling all 5 earlier facts.
 - **Prefix Caching Economics:** On Chat Completions, Turn 1 paid full cold cost (`$0.04093`, `14.75s`), while Turns 2–6 achieved **`99.97%–99.99%` cache hits** (`409,088–409,216` cached tokens), dropping per-turn cost **10x** to **`$0.00411–$0.00415`** and TTFT to **`5.58s–7.52s`**.
 - **Responses API Billing Behavior:** On `/v1/responses`, `previous_response_id` turns still reported `409,202–409,373` `prompt_tokens` (served from prefix cache at `99.96%–99.99%` hit rate, `$0.00411–$0.00416/turn`, `4.68s–8.33s/turn`).
 
-### Concurrency Sweep ([results/concurrency.json](results/concurrency.json))
+### Concurrency Sweep ([results/concurrency.json](../../results/concurrency.json))
 Parallel `40K`-token requests (`reasoning_effort="low"`):
 - `concurrency = 1`: `1/1` OK, `mean_ttft = 2.11s`, `wall_s = 2.13s`
 - `concurrency = 4`: `4/4` OK, `mean_ttft = 2.94s`, `max_ttft = 3.47s`, `wall_s = 3.47s`
@@ -161,7 +161,7 @@ Parallel `40K`-token requests (`reasoning_effort="low"`):
 Using Docker (`29.1.3`) + Pier (`datacurve-pier`) + `mini-swe-agent` (`model_class=litellm`, `temperature=1.0`, `reasoning_effort=high`, `max_tokens=8000`) inside isolated sandboxes on `pelican`, we ran the official `datacurve-ai/deep-swe` benchmark against `subq-savant-1.4`:
 
 1. **Smoke Calibration (`smoke-1`, `step_limit=40`):** On `obsidian-linter-scoped-ignore-ma`, Savant hit `LimitsExceeded` at step 40 before committing (`0/33` F2P, `1133/1133` P2P, `1,879,509` prompt tokens, `95.5%` cached, `$0.0426`).
-2. **12-Task Deterministic Sample (`deepswe-12`, `--n-tasks 12 --sample-seed 0`, `step_limit=120`, `--n-concurrent 2`, 2h 17m runtime) — [results/deepswe_12.json](results/deepswe_12.json):**
+2. **12-Task Deterministic Sample (`deepswe-12`, `--n-tasks 12 --sample-seed 0`, `step_limit=120`, `--n-concurrent 2`, 2h 17m runtime) — [results/deepswe_12.json](../../results/deepswe_12.json):**
    - **Overall Pass Rate:** **7/12 (58.3%)** binary pass (`0` infrastructure/agent errors; all `12/12` ended `Submitted`).
    - **Test Granularity:** **`97.19%` mean F2P** across the 12 suites and **`100.0%` P2P (`8,678 / 8,678` regression tests passed, 0 regressions)**.
    - **Token & Cache Economics:** `62,590,903` total prompt tokens, **`61,177,088` cached (`97.74%` cache hit!)**, `532,895` output tokens (`336,820` reasoning tokens) -> **`$1.0196` total (`$0.0850` average per full multi-turn repository task)**.
@@ -187,7 +187,7 @@ Using Docker (`29.1.3`) + Pier (`datacurve-pier`) + `mini-swe-agent` (`model_cla
 
 ## 9. Spend & Token Accounting Breakdown
 
-Aggregated across all `216` requests in [results/ledger.jsonl](results/ledger.jsonl) (`$0.10/1M` uncached input, `$0.01/1M` cached input, `$0.50/1M` output including reasoning):
+Aggregated across all `216` requests in [results/ledger.jsonl](../../results/ledger.jsonl) (`$0.10/1M` uncached input, `$0.01/1M` cached input, `$0.50/1M` output including reasoning):
 
 | Suite | Requests | Prompt Tokens | Cached Tokens | Output Tokens (`Reasoning`) | Cost (USD) |
 |---|---:|---:|---:|---:|---:|

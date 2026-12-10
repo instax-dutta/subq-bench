@@ -82,3 +82,4 @@ When the user requests a durable behavior change, record it here or in the relev
 
 - [src/subq_bench/AGENTS.md](src/subq_bench/AGENTS.md) — Core package: async SubQ HTTP/SSE client, pricing, budget ledger, token/haystack utilities, CLI, and reporting
 - [tests/AGENTS.md](tests/AGENTS.md) — Zero-credit offline unit tests for SSE parsing, cost/budget guardrails, suite generators/graders, and SWE isolation
+- [docs/AGENTS.md](docs/AGENTS.md) — Benchmark reports under `docs/reports/`, with relative links back to `results/` and `charts/`
